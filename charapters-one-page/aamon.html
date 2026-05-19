@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aamon — Mobile Legends</title>
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/charapters.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-cont">
+        <a href="/index.html"
+          ><img
+            src="https://i.pinimg.com/736x/67/dc/83/67dc8368b0bacb285beadb392f83142e.jpg"
+            width="220px"
+            alt="Mobile Legends"
+        /></a>
+        <ul class="ul-header">
+          <li>
+            <a href="/page/one-page.html" class="header-page">Персонажи</a>
+          </li>
+          <li><a href="/page/two-page.html" class="header-page">Карта</a></li>
+          <li>
+            <a href="/page/three-page.html" class="header-page">Артефакты</a>
+          </li>
+        </ul>
+        <button class="play-now">играть сейчас</button>
+      </div>
+    </header>
+    <main>
+      <section
+        class="hero-page"
+        id="heroPage"
+        style="
+          background-image: url(&quot;https://i.pinimg.com/736x/d8/09/f0/d809f0cd7a3ea6a7d9b8da2fd607fe78.jpg&quot;);
+          background-position: center 8%;
+        "
+      >
+        <div class="hero-page-shadow"></div>
+        <div class="container hero-page-content">
+          <div class="hero-info">
+            <h1>AAMON</h1>
+            <h2>ГЕРЦОГ ОСКОЛКОВ</h2>
+            <span>Assassin / Magic Damage</span>
+            <p>
+              Аамон — скрытный убийца, который использует магические осколки,
+              маскировку и быстрые атаки, чтобы внезапно уничтожать одиночные
+              цели.
+            </p>
+          </div>
+          <div class="hero-skins">
+            <h2>СКИНЫ</h2>
+            <div class="skins-list">
+              <div
+                class="skin-card active"
+                data-bg="https://i.pinimg.com/736x/d8/09/f0/d809f0cd7a3ea6a7d9b8da2fd607fe78.jpg"
+                data-position="center 8%"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/d8/09/f0/d809f0cd7a3ea6a7d9b8da2fd607fe78.jpg"
+                  alt="AAMON Duke of Shards"
+                  referrerpolicy="no-referrer"
+                />
+                <p>Duke of Shards</p>
+              </div>
+              <div
+                class="skin-card"
+                data-bg="https://i.pinimg.com/736x/53/a6/3a/53a63a95027bfb67dffde25cc54ba327.jpg"
+                data-position="center 12%"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/53/a6/3a/53a63a95027bfb67dffde25cc54ba327.jpg"
+                  alt="AAMON Night&#x27;s Edge"
+                  referrerpolicy="no-referrer"
+                />
+                <p>Night&#x27;s Edge</p>
+              </div>
+              <div
+                class="skin-card"
+                data-bg="https://i.pinimg.com/736x/1f/bf/6d/1fbf6d70d89e3dfd63dee0c61f029191.jpg"
+                data-position="center 12%"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/1f/bf/6d/1fbf6d70d89e3dfd63dee0c61f029191.jpg"
+                  alt="AAMON Noble Crest"
+                  referrerpolicy="no-referrer"
+                />
+                <p>Noble Crest</p>
+              </div>
+              <div
+                class="skin-card"
+                data-bg="https://i.pinimg.com/736x/54/97/09/54970922a3b33ad0406dfce8416b6852.jpg"
+                data-position="center 5%"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/54/97/09/54970922a3b33ad0406dfce8416b6852.jpg"
+                  alt="AAMON Vessel"
+                  referrerpolicy="no-referrer"
+                />
+                <p>Vessel</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="hero-skills">
+        <div class="container">
+          <h2 class="hero-skills-title">УМЕНИЯ</h2>
+          <div class="hero-skills-content">
+            <div class="skills-menu">
+              <button
+                class="skill-btn active"
+                data-title="Невидимая броня"
+                data-key="Passive"
+                data-desc="После попадания умением Аамон входит в состояние маскировки, восстанавливает здоровье, ускоряется и усиливает следующую базовую атаку."
+              >
+                <img
+                  src="https://static.wikia.nocookie.net/mobile-legends/images/0/0b/Invisible_Armor.png"
+                  alt="Невидимая броня"
+                  onerror="this.style.display = 'none'"
+                  referrerpolicy="no-referrer"
+                />
+                <span>Невидимая броня</span>
+              </button>
+              <button
+                class="skill-btn"
+                data-title="Осколки души"
+                data-key="Skill 1"
+                data-desc="Аамон выпускает магические осколки, наносит урон врагу и подготавливает цель для последующего добивания."
+              >
+                <img
+                  src="https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Soul_Shards.png"
+                  alt="Осколки души"
+                  onerror="this.style.display = 'none'"
+                  referrerpolicy="no-referrer"
+                />
+                <span>Осколки души</span>
+              </button>
+              <button
+                class="skill-btn"
+                data-title="Осколки убийцы"
+                data-key="Skill 2"
+                data-desc="Аамон бросает осколок вперёд. При попадании наносит магический урон, замедляет врага и помогает занять выгодную позицию."
+              >
+                <img
+                  src="https://static.wikia.nocookie.net/mobile-legends/images/5/52/Slayer_Shards.png"
+                  alt="Осколки убийцы"
+                  onerror="this.style.display = 'none'"
+                  referrerpolicy="no-referrer"
+                />
+                <span>Осколки убийцы</span>
+              </button>
+              <button
+                class="skill-btn"
+                data-title="Бесконечные осколки"
+                data-key="Ultimate"
+                data-desc="Аамон выпускает все накопленные осколки в выбранную цель. Чем меньше здоровья у врага, тем больше итоговый урон."
+              >
+                <img
+                  src="https://static.wikia.nocookie.net/mobile-legends/images/3/37/Endless_Shards.png"
+                  alt="Бесконечные осколки"
+                  onerror="this.style.display = 'none'"
+                  referrerpolicy="no-referrer"
+                />
+                <span>Бесконечные осколки</span>
+              </button>
+            </div>
+            <div class="skill-info-box">
+              <div class="skill-info-inner">
+                <h3 id="skillTitle">Невидимая броня</h3>
+                <span id="skillKey">Passive</span>
+                <p id="skillDesc">
+                  После попадания умением Аамон входит в состояние маскировки,
+                  восстанавливает здоровье, ускоряется и усиливает следующую
+                  базовую атаку.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-cont">
+        <div>
+          <h1>Mobile Legends: Bang Bang</h1>
+          <span>Designed by Muhamed Yanshanlo</span>
+          <p>© 2024 Mobile Legends: Bang Bang. Все права защищены.</p>
+        </div>
+        <div class="page-footer">
+          <h1>страница</h1>
+          <ul class="ul-footer">
+            <li><a href="/index.html">Главная</a></li>
+            <li><a href="/page/one-page.html">Персонажи</a></li>
+            <li><a href="/page/two-page.html">Карты</a></li>
+            <li><a href="/page/three-page.html">Артефакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" id="modal">
+      <div class="modal-window">
+        <button class="modal-close" id="modalClose" type="button">×</button>
+
+        <h2>
+          ПОНРАВИЛСЯ МОЙ ПРОЕКТ? <br />
+          напиши отзыв
+        </h2>
+
+        <form id="reviewForm">
+          <input
+            type="email"
+            id="email"
+            placeholder="Ваша электронная почта"
+            required
+          />
+
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Ваш номер телефона"
+            required
+          />
+
+          <button class="modal-btn" type="submit">отправить</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="../js/charapter.js"></script>
+    <script src="../js/page.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/slide.js"></script>
+    <audio id="bgMusic" src="../img/01. ABYSS.mp3" autoplay loop></audio>
+    <script src="../js/music.js"></script>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>map-Mobile Legends: Bang Bang</title>
+    <link rel="stylesheet" href="../css/page.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-cont">
+        <a href="/index.html">
+          <img
+            src="https://i.pinimg.com/736x/67/dc/83/67dc8368b0bacb285beadb392f83142e.jpg"
+            width="220px"
+          />
+        </a>
+
+        <ul class="ul-header">
+          <li>
+            <a href="/page/one-page.html" class="header-page">Персонажи</a>
+          </li>
+          <li><a href="/page/two-page.html" class="header-page">Карта</a></li>
+          <li>
+            <a href="/page/three-page.html" class="header-page">Артефакты</a>
+          </li>
+        </ul>
+
+        <button class="play-now">играть сейчас</button>
+      </div>
+    </header>
+    <section class="main-section">
+      <div class="container map-container">
+        <div class="slide-tab-map">
+          <div class="tabs">
+            <div class="tab-content active-content"></div>
+            <div class="tab-content"></div>
+            <div class="tab-content"></div>
+            <div class="tab-content"></div>
+
+            <div class="mlbb-search active-mlbb-search">
+              <div>
+                <p>
+                  Классическая карта Land of Dawn — основная карта Mobile
+                  Legends для режима 5 на 5. Она используется в Classic, Ranked,
+                  Custom и игре против ИИ. На ней есть три линии, лес, Turtle и
+                  Lord. Главная цель — разрушить башни и уничтожить базу врага.
+                </p>
+              </div>
+            </div>
+
+            <div class="mlbb-search">
+              <div>
+                <p>
+                  Линии в Mobile Legends — это дороги, по которым идут миньоны.
+                  На карте есть **EXP Lane**, **Gold Lane** и **Mid Lane**. Они
+                  нужны для получения опыта, золота и контроля центра. Главная
+                  задача — защищать башни, фармить и помогать команде разрушить
+                  базу врага.
+                </p>
+              </div>
+            </div>
+
+            <div class="mlbb-search">
+              <div>
+                <p>
+                  Custom-карты используются для игры с друзьями, тренировок или
+                  турниров. В Custom можно выбрать разные режимы, например
+                  Classic или Brawl, и настроить матч под себя.
+                </p>
+              </div>
+            </div>
+
+            <div class="mlbb-search">
+              <div>
+                <p>
+                  Карта Brawl — маленькая карта с одной линией. Она используется
+                  в режиме Brawl. Здесь матчи проходят быстрее, игроки почти
+                  сразу вступают в сражения, а главная цель — быстро
+                  продвигаться вперёд и ломать базу противника.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Кнопки -->
+          <div class="button-tab-content">
+            <div class="tab-btn active">Classic</div>
+            <div class="tab-btn">Line</div>
+            <div class="tab-btn">Custom</div>
+            <div class="tab-btn">Brawl</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="clock-page-2">
+      <div class="stopwatch">
+        <div class="container">
+          <h3>Homework 2</h3>
+          <div class="time">
+            <div class="time_block">
+              <div class="interval" id="seconds">0</div>
+            </div>
+          </div>
+          <div class="time_buttons">
+            <button class="btn" id="start">Start</button>
+            <button class="btn" id="stop">Stop</button>
+            <button class="btn" id="reset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-cont">
+        <div>
+          <h1>Mobile Legends: Bang Bang</h1>
+          <span>Designed by Muhamed Yanshanlo</span>
+          <p>© 2024 Mobile Legends: Bang Bang. Все права защищены.</p>
+        </div>
+        <div class="page-footer">
+          <h1>страница</h1>
+          <ul class="ul-footer">
+            <a href="/index.html">
+              <li>Главная</li>
+            </a>
+            <a href="/page/one-page.html">
+              <li>Персонажи</li>
+            </a>
+            <a href="/page/two-page.html">
+              <li>Карты</li>
+            </a>
+            <a href="/page/three-page.html">
+              <li>Артефакты</li>
+            </a>
+          </ul>
+        </div>
+        <div></div>
+      </div>
+    </footer>
+    <div class="modal" id="modal">
+      <div class="modal-window">
+        <button class="modal-close" id="modalClose" type="button">×</button>
+
+        <h2>
+          ПОНРАВИЛСЯ МОЙ ПРОЕКТ? <br />
+          напиши отзыв
+        </h2>
+
+        <form id="reviewForm">
+          <input
+            type="email"
+            id="email"
+            placeholder="Ваша электронная почта"
+            required
+          />
+
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Ваш номер телефона"
+            required
+          />
+
+          <button class="modal-btn" type="submit">отправить</button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/script.js"></script>
+    <script src="../js/page.js"></script>
+    <audio id="bgMusic" src="../img/01. ABYSS.mp3" autoplay loop></audio>
+    <script src="../js/music.js"></script>
+  </body>
+</html>

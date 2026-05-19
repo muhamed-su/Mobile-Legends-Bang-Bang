@@ -1,0 +1,341 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #041733;
+  color: white;
+}
+
+.hero-page,
+.hero-page *,
+.hero-skills,
+.hero-skills * {
+  color: white;
+}
+
+/* HERO */
+
+.hero-page {
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  position: relative;
+  transition: 0.4s ease;
+}
+
+.hero-page-shadow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.88),
+    rgba(0, 0, 0, 0.28),
+    rgba(0, 0, 0, 0.82)
+  );
+}
+
+.hero-page-content {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 55px;
+}
+
+.hero-info {
+  max-width: 430px;
+  background: rgba(0, 0, 0, 0.58);
+  padding: 28px;
+  border-radius: 18px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.hero-info h1 {
+  font-size: 70px;
+  line-height: 1;
+  font-weight: 900;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.hero-info h2 {
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 900;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.hero-info span {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.hero-info p {
+  font-size: 17px;
+  line-height: 1.65;
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* SKINS */
+
+.hero-skins {
+  max-width: 760px;
+  width: 100%;
+}
+
+.hero-skins h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 900;
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+.skins-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.skin-card {
+  width: 155px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.skin-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 7px;
+  display: block;
+  border: 2px solid transparent;
+}
+
+.skin-card p {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.skin-card.active img {
+  border-color: white;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.55);
+}
+
+.skin-card:hover {
+  transform: translateY(-6px);
+}
+
+/* SKILLS */
+
+.hero-skills {
+  background: #041733;
+  padding: 80px 0 110px;
+}
+
+.hero-skills-title {
+  text-align: center;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 900;
+  margin-bottom: 42px;
+}
+
+.hero-skills-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 38px;
+}
+
+.skills-menu {
+  width: 235px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skill-btn {
+  min-height: 118px;
+  border: 1px solid white;
+  border-radius: 12px;
+  background: transparent;
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.skill-btn img {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 10px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.skill-btn span {
+  display: block;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.skill-btn.active {
+  background: white;
+  color: #041733;
+}
+
+.skill-btn.active span {
+  color: #041733;
+}
+
+.skill-btn:hover {
+  transform: translateX(5px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.skill-btn.active:hover {
+  background: white;
+}
+
+.skill-info-box {
+  width: 680px;
+  min-height: 430px;
+  border: 1px solid white;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill-info-inner {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  padding: 34px 28px;
+}
+
+.skill-info-inner h3 {
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.skill-info-inner span {
+  display: inline-block;
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 6px 20px;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.skill-info-inner p {
+  font-size: 18px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+/* header поверх */
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 20;
+}
+
+@media (max-width: 1050px) {
+  .hero-page-content {
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 150px;
+  }
+
+  .hero-info {
+    max-width: 100%;
+  }
+
+  .hero-skills-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skills-menu {
+    width: 100%;
+    max-width: 680px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skill-info-box {
+    width: 100%;
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-info h1 {
+    font-size: 46px;
+  }
+
+  .hero-info h2 {
+    font-size: 22px;
+  }
+
+  .hero-info p {
+    font-size: 15px;
+  }
+
+  .skin-card {
+    width: 140px;
+  }
+
+  .skills-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-info-box {
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .skill-info-inner {
+    padding: 22px 18px;
+  }
+
+  .skill-info-inner h3 {
+    font-size: 24px;
+  }
+
+  .skill-info-inner p {
+    font-size: 16px;
+  }
+}

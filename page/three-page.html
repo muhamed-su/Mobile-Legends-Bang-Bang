@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artifact-Mobile Legends: Bang Bang</title>
+    <link rel="stylesheet" href="../css/page.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-cont">
+        <a href="/index.html">
+          <img
+            src="https://i.pinimg.com/736x/67/dc/83/67dc8368b0bacb285beadb392f83142e.jpg"
+            width="220px"
+          />
+        </a>
+
+        <ul class="ul-header">
+          <li>
+            <a href="/page/one-page.html" class="header-page">Персонажи</a>
+          </li>
+          <li><a href="/page/two-page.html" class="header-page">Карта</a></li>
+          <li>
+            <a href="/page/three-page.html" class="header-page">Артефакты</a>
+          </li>
+        </ul>
+
+        <button class="play-now">играть сейчас</button>
+      </div>
+    </header>
+    <section class="three-page-artifact">
+      <div class="container three-page-container">
+        <div class="tab">
+          <input checked id="tab-btn-1" name="tab-btn" type="radio" />
+          <label for="tab-btn-1">Атака</label>
+
+          <input id="tab-btn-2" name="tab-btn" type="radio" />
+          <label for="tab-btn-2">Магия</label>
+
+          <input id="tab-btn-3" name="tab-btn" type="radio" />
+          <label for="tab-btn-3">Защита</label>
+
+          <input id="tab-btn-4" name="tab-btn" type="radio" />
+          <label for="tab-btn-4">Передвижение</label>
+
+          <input id="tab-btn-5" name="tab-btn" type="radio" />
+          <label for="tab-btn-5">Лес</label>
+
+          <input id="tab-btn-6" name="tab-btn" type="radio" />
+          <label for="tab-btn-6">Роум</label>
+
+          <div class="tab-content-artifact" id="content-1">
+            <div class="container-artifact" id="attackItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на предмет атаки, чтобы увидеть описание.</p>
+            </div>
+          </div>
+
+          <div class="tab-content-artifact" id="content-2">
+            <div class="container-artifact" id="magicItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на магический предмет, чтобы увидеть описание.</p>
+            </div>
+          </div>
+
+          <div class="tab-content-artifact" id="content-3">
+            <div class="container-artifact" id="defenseItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на защитный предмет, чтобы увидеть описание.</p>
+            </div>
+          </div>
+
+          <div class="tab-content-artifact" id="content-4">
+            <div class="container-artifact" id="movementItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на предмет передвижения, чтобы увидеть описание.</p>
+            </div>
+          </div>
+
+          <div class="tab-content-artifact" id="content-5">
+            <div class="container-artifact" id="jungleItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на лесной предмет, чтобы увидеть описание.</p>
+            </div>
+          </div>
+
+          <div class="tab-content-artifact" id="content-6">
+            <div class="container-artifact" id="roamItems"></div>
+            <div class="what-artifact-use artifact-info-block">
+              <h2>Выбери предмет</h2>
+              <p>Нажми на роум-предмет, чтобы увидеть описание.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container footer-cont">
+        <div>
+          <h1>Mobile Legends: Bang Bang</h1>
+          <span>Designed by Muhamed Yanshanlo</span>
+          <p>© 2024 Mobile Legends: Bang Bang. Все права защищены.</p>
+        </div>
+        <div class="page-footer">
+          <h1>страница</h1>
+          <ul class="ul-footer">
+            <a href="/index.html">
+              <li>Главная</li>
+            </a>
+            <a href="/page/one-page.html">
+              <li>Персонажи</li>
+            </a>
+            <a href="/page/two-page.html">
+              <li>Карты</li>
+            </a>
+            <a href="/page/three-page.html">
+              <li>Артефакты</li>
+            </a>
+          </ul>
+        </div>
+        <div></div>
+      </div>
+    </footer>
+
+    <div class="modal" id="modal">
+      <div class="modal-window">
+        <button class="modal-close" id="modalClose" type="button">×</button>
+
+        <h2>
+          ПОНРАВИЛСЯ МОЙ ПРОЕКТ? <br />
+          напиши отзыв
+        </h2>
+
+        <form id="reviewForm">
+          <input
+            type="email"
+            id="email"
+            placeholder="Ваша электронная почта"
+            required
+          />
+
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Ваш номер телефона"
+            required
+          />
+
+          <button class="modal-btn" type="submit">отправить</button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/script.js"></script>
+    <script src="../js/page.js"></script>
+    <audio id="bgMusic" src="../img/01. ABYSS.mp3" autoplay loop></audio>
+    <script src="../js/music.js"></script>
+  </body>
+</html>
